@@ -6,6 +6,7 @@ import Periodos from './pages/Periodos';
 import './App.css';
 import Entidades from './pages/Entidades';
 import LiquidacionDiaria from './pages/LiquidacionDiaria';
+import CobroComisiones from './pages/CobroComisiones';
 
 function App() {
   const [activeMenu, setActiveMenu] = useState('tarifas');
@@ -19,7 +20,7 @@ function App() {
           component: <Dashboard />
         };
       case 'tarifas':
-        return {
+        return {  
           title: 'Tarifas',
           subtitle: 'Gestión de tarifas del sistema',
           component: <Tarifas />
@@ -37,6 +38,13 @@ function App() {
           title: 'Entidades',
           subtitle: 'Instituciones participantes del sistema',
           component: <Entidades />
+        };
+
+        case 'cobro':
+        return {
+          title: 'Cobro de Comisiones',
+          subtitle: 'Proceso de cobro de tarifas e integración con Sisventas',
+          component: <CobroComisiones />
         };
 
          case 'liquidacion':

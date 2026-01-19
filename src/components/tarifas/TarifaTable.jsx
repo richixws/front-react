@@ -41,7 +41,8 @@ const TarifaTable = ({ tarifas, onEdit, onDelete }) => {
     <DataTable
       value={tarifas}
       paginator
-      rows={10}
+      rows={5}
+      rowsPerPageOptions={[5, 10, 25, 50]}
       className="p-datatable-sm"
       emptyMessage="No hay tarifas registradas"
     >
